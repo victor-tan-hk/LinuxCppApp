@@ -6,9 +6,9 @@ namespace linuxcppapp {
 
 int add(const int first, const int second) {
     
-    // return first + second;
+    return first + second;
 
-    return first - second;
+    // return first - second;
 
 
 }
